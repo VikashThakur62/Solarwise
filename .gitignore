@@ -1,0 +1,78 @@
+# ==============================================================================
+# SolarWise - Git Ignore Rules
+# Django 5.x | Python 3.10+ | Scikit-Learn | Modern Web
+# ==============================================================================
+
+# --- Python Bytecode & Compilation ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dll
+*.dylib
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+include/
+lib/
+lib64/
+
+# --- Environment Variables & Sensitive Credentials ---
+.env
+.env.local
+.env.*.local
+*.env
+local_settings.py
+
+# --- Django Runtime, Cache & Static Collection ---
+*.log
+*.pot
+*.sql
+db.sqlite3-journal
+db.sqlite3-shm
+db.sqlite3-wal
+staticfiles/
+.webassets-cache/
+
+# --- Jupyter Notebook Artifacts ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Machine Learning Temporary & Cache Dumps ---
+joblib_memmapping/
+*.joblib_temp/
+
+# --- Code Editor & IDE Metadata ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.orig
+
+# --- Operating System Artifacts ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Temporary, Scratch & Local Backup Files ---
+CHANGELOG_LOCAL.md
+PROJECT_UPDATES.md
+scratch/
+*.tmp
+*.bak
+*.old
